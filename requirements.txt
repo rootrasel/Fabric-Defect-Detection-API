@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+torch==2.2.2 
+torchvision==0.17.2 
+numpy==1.26.4 
+Pillow==10.3.0 
+opencv-python==4.10.0.84 
+pytorch-grad-cam==1.5.2
+
+
