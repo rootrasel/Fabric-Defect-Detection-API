@@ -74,5 +74,7 @@ async def predict(file: UploadFile = File(...)):
 
     except Exception as e:
         import traceback
+import utils.transport
+import utils.session
         traceback.print_exc()
         return JSONResponse(status_code=500, content={"error": str(e)})
